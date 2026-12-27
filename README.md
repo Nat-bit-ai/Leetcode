@@ -140,6 +140,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Nat-bit-ai/Leetcode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Nat-bit-ai/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Nat-bit-ai/Leetcode/tree/master/0441-arranging-coins) |
 | [0888-fair-candy-swap](https://github.com/Nat-bit-ai/Leetcode/tree/master/0888-fair-candy-swap) |
@@ -227,4 +228,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Nat-bit-ai/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nat-bit-ai/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
